@@ -104,3 +104,4 @@ dialog#lightbox::backdrop{background:rgba(30,22,16,.82)}
 .hero-actions .btn-ghost{margin-left:.5rem}
 @media (max-width:640px){ .text-link{display:inline-block;margin:.9rem 0 0} nav ul{gap:.7rem} nav a{font-size:.8rem} }
 @media (max-width:480px){ nav li:nth-child(4), nav li:nth-child(3){display:none} }
+@media (max-width:640px){ .hero-actions .btn-ghost{margin-left:0} }
