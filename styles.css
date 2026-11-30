@@ -115,9 +115,6 @@ dialog#lightbox::backdrop{background:rgba(30,22,16,.82)}
 @media (max-width:480px){ nav li:nth-child(4), nav li:nth-child(3){display:none} }
 @media (max-width:640px){ .hero-actions .btn-ghost{margin-left:0} }
 
-.shot-pair{display:grid;grid-template-columns:1fr;border-bottom:1px solid var(--line)}
-.shot-pair .shot{border-bottom:1px solid var(--line)}
-.shot-pair .shot:last-child{border-bottom:0}
 .shot.zoom{cursor:zoom-in}
 a.zoom.inline{cursor:zoom-in;font-weight:600;text-decoration:none}
 a.zoom.inline:hover{text-decoration:underline}
