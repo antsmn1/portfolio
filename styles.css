@@ -30,11 +30,11 @@ nav a:hover{color:var(--accent)}
   linear-gradient(180deg,var(--paper),var(--paper-2))}
 
 .hero-grid{display:grid;grid-template-columns:1fr auto;gap:2rem 3rem;align-items:center}
-.headshot{width:10.5rem;height:10.5rem;border-radius:50%;object-fit:cover;object-position:center 20%;
+.headshot{width:18rem;height:18rem;border-radius:50%;object-fit:cover;object-position:center 20%;
   box-shadow:0 2px 14px rgba(43,36,32,.14);background:var(--paper-2)}
 @media (max-width:640px){
   .hero-grid{grid-template-columns:1fr;gap:1.5rem}
-  .headshot{order:-1;width:8.25rem;height:8.25rem}
+  .headshot{order:-1;width:11rem;height:11rem}
 }
 .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:600;color:var(--green);margin:0 0 .75rem}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;color:var(--ink)}
